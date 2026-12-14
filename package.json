@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@iconify-json/mdi": "^1.2.3",
-    "@iconify-json/simple-icons": "^1.2.105",
+    "@iconify-json/simple-icons": "^1.2.106",
     "fast-check": "^4.11.0",
     "markdownlint-cli2": "^0.24.2",
     "prettier": "^3.10.2",
